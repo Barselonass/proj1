@@ -1,5 +1,6 @@
 # config.py   настройки приложения
 
 APP_NAME = "MyApp"
-DEBUG = False
+DEBUG = True
+LOG_LEVEL = "INFO"
 MAX_RETRIES = 3
